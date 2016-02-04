@@ -63,6 +63,8 @@ So go back to your console and `cd C:\tools\ruby22\DevKit2` to get to the DevKit
 - C:\tools\ruby22
 ```
 
+This is so that DevKit can find your Ruby installation directory.
+
 I use Atom as my editor so I entered `atom C:\tools\ruby22\DevKit2\config.yml` into my console and was able to edit it from there.
 
 Example:
