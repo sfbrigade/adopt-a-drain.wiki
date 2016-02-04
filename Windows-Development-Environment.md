@@ -13,7 +13,7 @@ In response to [Issue #67](https://github.com/sfbrigade/adopt-a-drain/issues/67)
 
 ### Chocolately
 
-To make installations of individual components a bit more smooth, I've decided to use [Chocolately](https://chocolatey.org/). A Windows only alternative to `homebrew`, `apt`, and `yum`. There are installation instructions on their homepage but I'll reproduce them here since they're so terse:
+To make installations of individual components a bit more smooth, I've decided to use [Chocolately](https://chocolatey.org/) - a Windows only alternative to `homebrew`, `apt`, and `yum`. There are installation instructions on their homepage but I'll reproduce them here since they're so terse:
 
 * Open up your start menu (Windows key)
 * Right click on the Command Prompt entry (type `cmd` while the start menu is up to search for it if you're having trouble finding it) and open it up as an administrator.
