@@ -138,6 +138,8 @@ The output of `rake test` should look a little like this:
 
 ![](http://imgur.com/vYFT1SE.png)
 
+And if you really want to get fancy, run `rails server` and navigate to `http://127.0.0.1:3000/` in your browser to get to the good stuff.
+
 # Troubleshooting
 
 ### Command not found
