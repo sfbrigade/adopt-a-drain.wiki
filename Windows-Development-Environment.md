@@ -156,7 +156,7 @@ You can always print your %PATH% using `echo %PATH%` and you can `choco install 
 
 ### x86_64-w64-mingw32-gcc not found
 
-One problem I encountered was that the gcc binary called by the `make` command was missing from my %PATH%. The `mingw` package should contain that binary so you would just need to specify the `mingw` bin directory in your %PATH% if it isn't there. Refer to the above explanation to accomplish this. Check out the above image, which shows my %PATH%, as a reference.
+One problem I encountered was that the gcc binary called by the `make` command was missing from my %PATH%. The `mingw` package should contain that binary so you would just need to specify the `mingw` bin directory in your %PATH% if it isn't there. Refer to the above explanation to accomplish this. Check out the above image, which shows my %PATH% as a reference.
 
 Happy hacking!
 
