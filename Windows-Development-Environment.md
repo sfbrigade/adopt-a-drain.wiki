@@ -24,7 +24,7 @@ To make installations of individual components a bit more smooth, I've decided t
 @powershell -NoProfile -ExecutionPolicy Bypass -Command "iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))" && SET PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin
 ```
 
-### Installing prerequisites with Chocolately
+### Installing Prerequisites With Chocolately
 
 The minimum requirements:
 
@@ -46,7 +46,7 @@ After you're done installing all the packages, close and reopen your terminal.
 
 ### Fork and Checkout Adopt-a-Drain
 
-Doesn't matter if you use git from the command line or use the GitHub desktop client. I prefer the command line for most tasks but using the desktop client means you won't have to continually enter your GitHub credentials. Keep note of your repository location.
+Doesn't matter if you use git from the command line or use the GitHub desktop client. I prefer the command line for most tasks but using the desktop client means you won't have to continually enter your GitHub credentials or configure SSH. Keep note of your repository location.
 
 ### Configure DevKit
 
@@ -56,7 +56,7 @@ From the Ruby Gems website:
 
 Compilation of C code requires some setup on Windows and we'll need to get that working before we try to install some of the gems required by Adopt-a-Drain.
 
-So go back to your Command Prompt and `cd C:\tools\ruby22\DevKit2` to get to the DevKit installation directory. What you'll want to do is edit the `config.yml` file so that it contains this entry at the bottom:
+So go back to your console and `cd C:\tools\ruby22\DevKit2` to get to the DevKit installation directory. What you'll want to do is edit the `config.yml` file so that it contains this entry at the bottom:
 
 ```
 ---
@@ -67,7 +67,7 @@ I use Atom as my editor so I entered `atom C:\tools\ruby22\DevKit2\config.yml` i
 
 Example:
 
-![](http://imgur.com/DvfuwAS)
+![](http://imgur.com/DvfuwAS.png)
 
 Then you'll want to execute DevKit so it can do its thang: `ruby dk.rb`.
 
@@ -109,7 +109,7 @@ You should have an application called PostgresAdmin III installed. Open it. Ther
 
 You'll want to right click on it and click 'connect' and enter `Postgres1234` as the password? Did it connect? Cool. It works.
 
-![](http://imgur.com/BmvbMKK)
+![](http://imgur.com/BmvbMKK.png)
 
 Now in the Adopt-a-Drain directory you'll need to edit the database properties to include the credentials Rails needs to authenticate to your PostgreSQL instance.
 
@@ -120,7 +120,7 @@ username: postgres
 password: Postgres1234
 ```
 
-![](http://imgur.com/Xs6ncvF)
+![](http://imgur.com/Xs6ncvF.png)
 
 ### Let er' Rip
 
@@ -134,7 +134,7 @@ rake test
 
 The output of `rake test` should look a little like this:
 
-![](http://imgur.com/vYFT1SE)
+![](http://imgur.com/vYFT1SE.png)
 
 # Troubleshooting
 
@@ -146,7 +146,9 @@ If that's the case, you need to edit your %PATH% so that the binary is picked up
 
 Go to your start menu and start typing 'variable' to have it search for `Edit the system environment variables` portion of the control panel. Click on the Environment Variables button and then double click on on the `path` field to get to the customization panel for your %PATH%. So if the command you're trying to execute exists in `C:\path\to\bin` then you'll need to click on the New button and add the path to that directory and then save the modification to the path variable. If you find the directory is already there then try elevating it up the %PATH% by clicking the Move Up button.
 
-![Screenshot of path windows for guidance](http://imgur.com/7mGgzAO)
+You can always print your %PATH% using `echo %PATH%` and you can `choco install which` to get the `which` command which you can use to print the directory for a binary in your path. Ex: `which ruby`.
+
+![Screenshot of path windows for guidance](http://imgur.com/7mGgzAO.png)
 
 ### x86_64-w64-mingw32-gcc not found
 
