@@ -83,7 +83,7 @@ Even with DevKit installed and functional, I found I still had trouble with this
 
 So you'll need to locate where your gems are installed for your bundle. For me, gems were installed here: `C:/tools/ruby22/lib/ruby/gems/2.2.0/gems/`. You can use the `bundle show` command on any gem listed in your Gemfile to print the installation path.
 
-![](http://imgur.com/SWJBdtq)
+![](http://imgur.com/SWJBdtq.png)
 
 In this case, `bcrypt-ruby` was installed here:
 
