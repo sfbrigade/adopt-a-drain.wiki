@@ -109,7 +109,7 @@ Go back into your Adopt-a-Drain directory and `bundle install`.
 
 You should have an application called PostgresAdmin III installed. Open it. There should be a single server running.
 
-You'll want to right click on it and click 'connect' and enter `Postgres1234` as the password? Did it connect? Cool. It works.
+You'll want to right click on it and click 'connect' and enter `Postgres1234` as the password. Did it connect? Cool. Postgres is running and ready to store data.
 
 ![](http://imgur.com/BmvbMKK.png)
 
