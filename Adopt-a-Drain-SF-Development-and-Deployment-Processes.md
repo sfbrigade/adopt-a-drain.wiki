@@ -61,6 +61,12 @@ Typical workflow:
 * Open a pull request against the `production` branch
   * This will run tests via TravisCI
   * Tag individuals for feedback if appropriate
+	* A [Heroku review app][heroku_review_app] will automatically be deployed
+		with your changes
+      * This review app can be used to solicit UI or UX feedback from others
+      * The default users `john@example.com/password` and
+        `admin@example.com/password` will exist and can be used for testing (you
+        can also register new users as usual)
   * For larger changes, ensure that you receive feedback before merging
 * When the pull request is green and you've gotten feedback for larger changes,
   merge the pull request via the Github UI
@@ -94,4 +100,5 @@ Changes are generally pushed to staging first, and then promoted to production.
 [github_issues]: https://github.com/sfbrigade/adopt-a-drain/issues
 [github_project]: https://github.com/sfbrigade/adopt-a-drain/projects/1
 [heroku_toolbelt]: https://devcenter.heroku.com/articles/heroku-cli
+[heroku_review_app]: https://devcenter.heroku.com/articles/github-integration-review-apps
 [rbenv]: https://github.com/rbenv/rbenv
