@@ -58,7 +58,7 @@ Typical workflow:
     to see notes about writing good commit messages
 * Run the tests via `./bin/rake`
 * Push branch up to Github
-* Open a pull request against the `production` branch
+* Open a pull request against the `master` branch
   * This will run tests via TravisCI
   * Tag individuals for feedback if appropriate
 	* A [Heroku review app][heroku_review_app] will automatically be deployed
@@ -81,7 +81,7 @@ Changes are generally pushed to staging first, and then promoted to production.
 * See [How Heroku
   Works](https://devcenter.heroku.com/articles/how-heroku-works) for an
   overview of what Heroku is and how applications are deployed to it.
-* All changes on the `production` branch will automatically be released to the
+* All changes on the `master` branch will automatically be released to the
   `adoptadrainsf-staging` Heroku application
 * You can promote these changes to the `adoptadrainsf` Heroku application
   (which is what serves [Adopt-a-Drain SF](http://adoptadrain.sfwater.org/) via
